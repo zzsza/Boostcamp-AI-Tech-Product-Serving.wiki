@@ -13,4 +13,4 @@ streamlit run example.py
 
 ![image](https://user-images.githubusercontent.com/18207755/170989879-06b044d3-e2c9-4989-a4c1-205ba2d81687.png)
 
-다음과 같이 이미지를 확인할 수 있음
+위와 같이 이미지를 확인할 수 있음
