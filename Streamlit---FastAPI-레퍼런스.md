@@ -1,0 +1,2 @@
+- [streamlit-fastapi-model-serving](https://github.com/davidefiocco/streamlit-fastapi-model-serving)
+- 강의에서 다룬 Streamlit 프론트엔드와 FastAPI 백엔드 구조를 확인할 수 있는 레퍼런스 Github
