@@ -1,4 +1,4 @@
-## Case Study or Target User
+## Target User
 - 어떤 상황인 경우에 이 글이 도움이 됩니다를 설명합니다
 
 ## Why you need to know
