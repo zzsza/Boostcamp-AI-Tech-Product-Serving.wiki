@@ -26,7 +26,8 @@
 
 개발 전 기술 문서는 크게 다음 2가지가 있습니다.
 
-**- 테크 스펙 문서 (Tech Specification Document)**
+#### 테크 스펙 문서 (Tech Specification Document)
+
   - 이 개발 프로젝트 사이클을 통해 **"무엇" 개발할 것인지**를 명확히 합니다.
   - 개발 전 프로젝트 사이클의 시작점이 됩니다.
   - 주로 다음과 같은 내용이 작성됩니다.
@@ -42,7 +43,8 @@
     - https://blog.banksalad.com/tech/we-work-by-tech-spec/
     - https://eng.lyft.com/awesome-tech-specs-86eea8e45bb9
 
-**- 시스템 디자인 문서 (System Design Document)**
+#### 시스템 디자인 문서 (System Design Document)
+
   - 개발하고자 하는 무엇을 **"어떻게" 구현할 것인지**를 명확히 합니다.
      - 개발하고자 하는 전체에 대해서 다룰 수도 있고,
      - 개발하는 핵심 컴포넌트 일부에 대한 문서일 수 있습니다.
