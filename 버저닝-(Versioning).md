@@ -94,6 +94,8 @@ $ git log --oneline
 
 - https://www.conventionalcommits.org/en/v1.0.0/
 
+<br>
+
 ### 커밋 메시지로 시멘틱 버저닝을 자동화하는 방법
 
 위처럼 Conventional Commit 규칙을 사용하면 시멘틱 버전을 추론하는 걸 넘어 버전을 자동화할 수 있습니다.
