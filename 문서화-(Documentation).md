@@ -41,6 +41,7 @@
   - 다음 내용들을 참고해보시면 좋습니다.
     - https://blog.banksalad.com/tech/we-work-by-tech-spec/
     - https://eng.lyft.com/awesome-tech-specs-86eea8e45bb9
+
 **- 시스템 디자인 문서 (System Design Document)**
   - 개발하고자 하는 무엇을 **"어떻게" 구현할 것인지**를 명확히 합니다.
      - 개발하고자 하는 전체에 대해서 다룰 수도 있고,
