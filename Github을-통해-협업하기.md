@@ -87,8 +87,8 @@ PR은 각 엔지니어의 작업 단위와 코드 내의 변경 사항, 그리�
 #### Github Pull Requests Template 사용하기
 Github에서는 레포 내에서 사용할 PR 템플릿을 만드는 기능을 제공합니다. 자세한 방법은 아래의 사항을 참고해주세요.
 
-https://2jinishappy.tistory.com/337
-https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/creating-a-pull-request-template-for-your-repository#adding-a-pull-request-template
+[좋은 Pull Request를 만드는 방법과 PR Template 구성](https://2jinishappy.tistory.com/337)  
+[Adding a pull request template | Github Docs](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/creating-a-pull-request-template-for-your-repository#adding-a-pull-request-template)
 
 PR TEMPLATE에서는 아래와 같은 정보를 주로 담으면 좋습니다. 
 - Tickets/Issues: 관련 이슈나 티켓
@@ -102,18 +102,22 @@ PR TEMPLATE에서는 아래와 같은 정보를 주로 담으면 좋습니다.
 
 ![image](https://user-images.githubusercontent.com/24207964/189668807-5933ea24-764f-4a7d-9bb6-77e54cf1b5ea.png)
 
-위 그림은 리뷰에서 집중해야하는 것과 집중하지 않아도 되는 것들을 알려줍니다. 
-스타일에 대한 리뷰가 가장 덜 중요합니다. 스타일은 린터나 툴을 통해서 최대한 해결하는 것이 좋고, 잠재적인 버그와 코드의 디자인, 또한 문제와 그에대한 접근법에 대한 논의를 통한 팀원들과의 협의를 찾는 것이 더 중요하다는 점을 잊지 말아야합니다.
+위 그림은 리뷰에서 집중해야하는 것과 집중하지 않아도 되는 것들을 알려줍니다.   
+스타일에 대한 리뷰가 가장 덜 중요합니다. 스타일은 린터나 툴을 통해서 최대한 해결하는 것이 좋습니다.   
+대신에 잠재적인 버그와 코드의 디자인, 또한 문제와 그에대한 접근법에 대한 논의를 통한 팀원들과의 협의를 찾는 것이 더 중요하다는 점을 잊지 말아야합니다.
 
 아래는 구글의 코드 리뷰어 가이드입니다.
 
 [Code Review Developer Guide](https://google.github.io/eng-practices/review/)
 
 ### 4. 이슈 (Issues)
-깃헙에서 이슈는 어려가지 방법으로 사용됩니다. 
+깃헙에서 이슈는 어려가지 방법으로 사용됩니다. 작업에 대한 진행 상황, 버그 트래킹, 피쳐 요청에 대해서 사용하기도 합니다.   
+많은 오픈 소스 프로젝트에서 이슈를 버그와 문제 해결 방법에 대한 위키로 사용하기도 합니다. 
 
+깃헙에서는 PR과 마찬가지로 이슈 템플릿 기능을 제공하고, 추가적으로 이슈들을 필터링하기 위한 라벨링, 그리고 작업 상황, 피쳐에 대한 계획을 더 잘 파악하기 위한 마일스톤도 제어할 수 있습니다. 
 
-### 더 나아가기
+[Issue and Pull Request templates](https://github.blog/2016-02-17-issue-and-pull-request-templates/)
+[Managing labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels#creating-a-label)
 
 
 ## References
