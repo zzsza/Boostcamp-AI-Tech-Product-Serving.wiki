@@ -52,10 +52,67 @@
 
 규칙이 필요해서 규칙을 만드는 것보다. 문제를 정의하고, 조직에서 해결해야하는 것들이 무엇인지, 그것들을 어떻게 해결할지에 대한 고민의 끝에는 규칙이 있습니다. 
 
+
+***
+
+아래에는 주로 하는 팀내 규칙들에 대해 이야기 합니다. 
+
 ### 1. 커밋 (Commits)
-### 2. PR
-### 3. 리뷰
-### 4. 스타일 가이드
+각 코드 변경 사항을 세부 코드를 열어보지 않아도, 커밋 메시지만 읽어도 변경 기록을 유추할 수 있도록 하는 목적
+
+#### Conventional Commits
+[Conventional Commits](https://www.conventionalcommits.org/ko/v1.0.0-beta.4/)
+컨벤셔널 커밋은 커밋 메세지에 사용자와 기계 모두가 이해할 수 있는 의미를 부여하기 위한 스펙입니다. 
+
+```
+<타입>[적용 범위(선택 사항)]: <설명>
+
+[본문(선택 사항)]
+
+[꼬리말(선택 사항)]
+```
+
+#### 자체 커밋 컨벤션 정하기
+위에서 언급한 것처럼 컨벤셔널 커밋은 하나의 예시입니다.  
+팀 내에서 다른 커밋 규칙을 따른다고 해서 잘못된 것이 아닙니다. 다만 팀내에서 일관성있어야 하고, 전달하려는 바가 명확해야 합니다. 
+
+참고: [[Git] Commit Message Convention(커밋 메시지 컨벤션)](https://string.tistory.com/112)
+
+
+### 2. PR (Pull Requests)
+PR은 각 엔지니어의 작업 단위와 코드 내의 변경 사항, 그리고 코드에 대한 논의와 결정이 일어나는 곳입니다. 
+좋은 PR이 중요한 이유는 긍정적인 논의를 통해 코드의 결함을 미연에 방지하고 더 견고해지게 만들기 위하고, 나아가 다른 작업에서의 작업 생산성을 높히기 위한 팀내 협업을 위해서 이기도 합니다. 
+위에서도 언급한 것과 같이 PR의 코드 변경 사항은 작으면 작을 수록 좋습니다 (참고: [Optimal pull request size](https://smallbusinessprogramming.com/optimal-pull-request-size/)). 리뷰어는 리뷰를 할 코드가 너무 많아서 피로해지고, 리뷰받는 사람은 변경사항이 많기 때문에 피드백 후 고칠 사항도 많아져 더 피로해지게 됩니다.
+
+#### Github Pull Requests Template 사용하기
+Github에서는 레포 내에서 사용할 PR 템플릿을 만드는 기능을 제공합니다. 자세한 방법은 아래의 사항을 참고해주세요.
+
+https://2jinishappy.tistory.com/337
+https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/creating-a-pull-request-template-for-your-repository#adding-a-pull-request-template
+
+PR TEMPLATE에서는 아래와 같은 정보를 주로 담으면 좋습니다. 
+- Tickets/Issues: 관련 이슈나 티켓
+- Description: 설명
+- 체크리스트: 해당 레포에 만들어지는 PR 공통으로 수행해야하는 체크리스트 (테스트 수행 여부, 특정 스타일가이드 관련 코드 체크 여부 등)
+- (optional) 리뷰 받고 싶은 부분
+
+### 3. 리뷰 (Code Reviews)
+
+리뷰에서는 PR로 만들어진 코드 변경사항들을 리뷰합니다. 
+
+![image](https://user-images.githubusercontent.com/24207964/189668807-5933ea24-764f-4a7d-9bb6-77e54cf1b5ea.png)
+
+위 그림은 리뷰에서 집중해야하는 것과 집중하지 않아도 되는 것들을 알려줍니다. 
+스타일에 대한 리뷰가 가장 덜 중요합니다. 스타일은 린터나 툴을 통해서 최대한 해결하는 것이 좋고, 잠재적인 버그와 코드의 디자인, 또한 문제와 그에대한 접근법에 대한 논의를 통한 팀원들과의 협의를 찾는 것이 더 중요하다는 점을 잊지 말아야합니다.
+
+아래는 구글의 코드 리뷰어 가이드입니다.
+
+[Code Review Developer Guide](https://google.github.io/eng-practices/review/)
+
+### 4. 이슈 (Issues)
+깃헙에서 이슈는 어려가지 방법으로 사용됩니다. 
+
+
 ### 더 나아가기
 
 
