@@ -1,1 +1,1 @@
-Welcome to the Boostcamp-AI-Tech-Product-Serving wiki!
+해당 위키는 부스트캠프 AI Tech 수강생분들이 보면 좋은 내용으로 이루어져 있습니다.
