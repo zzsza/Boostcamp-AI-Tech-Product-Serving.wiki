@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/zzsza/Boostcamp-AI-Tech-Product-Serving/wiki">Home</a></h1>
+<h2><a href="https://github.com/zzsza/Boostcamp-AI-Tech-Product-Serving/wiki">Home</a></h2>
 <h1> 효율적으로 일하기 </h1>
   <ul>
     <li><a href="https://github.com/zzsza/Boostcamp-AI-Tech-Product-Serving/wiki/%2301.-%ED%9A%8C%EA%B3%A0">회고</a></li>
