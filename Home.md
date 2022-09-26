@@ -1,9 +1,9 @@
-해당 위키는 부스트캠프 AI Tech 수강생분들이 보면 좋은 내용으로 이루어져 있습니다.
-
+해당 위키는 부스트캠프 AI Tech 수강생분들이 보면 좋은 내용으로 이루어져 있습니다
 
 궁금한 내용이 있으면 부스트캠프 AI Tech 슬랙 채널에 말씀해주세요 :)
 
-### 목차
+---
+
 <h1><a href="https://github.com/zzsza/Boostcamp-AI-Tech-Product-Serving/wiki">Home</a></h1>
 <h1> 효율적으로 일하기 </h1>
   <ul>
