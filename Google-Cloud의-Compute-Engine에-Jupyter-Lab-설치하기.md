@@ -56,8 +56,14 @@ c.NotebookApp.open_browser = False
 c.NotebookApp.password = '위에서 복사한 암호 붙여넣기'
 ```
 
-- Jupyter 실행
+## 05. Jupyter 실행
 
 ```
 jupyter lab
+```
+
+- 만약 nohup으로 계속 띄우고 싶다면
+
+```
+nohup jupyter lab --ip=0.0.0.0 --port 8888 --no-browser --allow-root 1>/dev/null 2>&1 &
 ```
