@@ -24,8 +24,7 @@ sudo apt-get install python3-pip
 
 ## 03. Jupyter 설치
 ```
-apt-get install jupyter
-pip install jupyterlab
+pip3 install jupyterlab
 ```
 
 ## 04. Jupyter Lab 설정
