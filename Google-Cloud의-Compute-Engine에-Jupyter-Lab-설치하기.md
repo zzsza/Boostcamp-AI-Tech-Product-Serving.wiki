@@ -1,1 +1,63 @@
-tbd
+
+## 01. Compute Engine 인스턴스 생성 및 방화벽 생성
+- 스토리지 - [이미지](https://console.cloud.google.com/compute/images)로 이동
+- PyTorch로 검색
+- [c2-deeplearning-pytorch-1-10-cu110-v20220227-debian-10](https://console.cloud.google.com/compute/imagesDetail/projects/ml-images/global/images/c2-deeplearning-pytorch-1-10-cu110-v20220227-debian-10)을 사용해 인스턴스 만들기
+- 방화벽 : HTTP 트래픽 허용, HTTPS 트래픽 허용
+- VPC 네트워크 - 방화벽 이동
+  - 방화벽 규칙 만들기
+  - 이름 : jupyter
+  - 대상 태그 : jupyter
+  - 소스 필터(IPv4 범위) : 0.0.0.0/0
+  - 지정된 프로토콜 및 포트 : TCP, 8888
+- Compute Engine으로 돌아가서 이름을 클릭한 후, 네트워킹에 jupyter 입력 후 저장
+
+## 02. 인스턴스 접속
+- VM 인스턴스 우측의 SSH 클릭 - 브라우저에서 SSH를 통해 연결
+- 연결한 후 다음 커맨드 실행
+
+```
+apt-get update
+apt-get upgrade
+apt-get install python3-pip
+```
+
+## 03. Jupyter 설치
+```
+apt-get install jupyter
+pip install jupyterlab
+```
+
+## 04. Jupyter Lab 설정
+- 터미널에서 ipython3 입력 후 아래 커맨드 실행
+
+```
+from notebook.auth import passwd
+passwd()
+exit()
+```
+
+- Out [2]에 나오는 부분 복사
+- 아래 명령어로 config 파일 생성
+
+```
+jupyter notebook --generate-config
+vi ~/.jupyter/jupyter_notebook_config.py
+```
+
+- config 파일 하단에 아래 내용 추가
+
+```
+c = get_config()
+c.JupyterApp.config_file_name = 'juyter_notebook_config.py'
+c.NotebookApp.allow_origin = '*'
+c.NotebookApp.ip = 'Compute Engine VM 인스턴스의 내부 IP'
+c.NotebookApp.open_browser = False
+c.NotebookApp.password = '위에서 복사한 암호 붙여넣기'
+```
+
+- Jupyter 실행
+
+```
+jupyter lab
+```
