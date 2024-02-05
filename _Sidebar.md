@@ -11,6 +11,7 @@
     <li><a href="https://github.com/zzsza/Boostcamp-AI-Tech-Product-Serving/wiki/%2305.-%EB%B2%84%EC%A0%80%EB%8B%9D-(Versioning)">버저닝</a></li>
     <li><a href="https://github.com/zzsza/Boostcamp-AI-Tech-Product-Serving/wiki/%2306.-%EB%A1%9C%EA%B9%85,-%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%A7%81-(Logging-&-Error-Handling)">로그, 에러 핸들링</a></li>
     <li><a href="https://github.com/zzsza/Boostcamp-AI-Tech-Product-Serving/wiki/%2307.-%ED%85%8C%EC%8A%A4%ED%8C%85-(Testing-in-Software)">테스팅</a></li>
+    <li><a href="https://github.com/zzsza/Boostcamp-AI-Tech-Product-Serving/wiki/Google-Cloud%EC%9D%98-Compute-Engine%EC%97%90-Jupyter-Lab-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0">Google Cloud Compute Engine에서 Jupyter Lab 설치하기</a></li>
   </ul>
 <h1> MLOps </h1>
   <ul>
