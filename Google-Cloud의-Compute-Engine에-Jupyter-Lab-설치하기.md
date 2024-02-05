@@ -14,12 +14,12 @@
 
 ## 02. 인스턴스 접속
 - VM 인스턴스 우측의 SSH 클릭 - 브라우저에서 SSH를 통해 연결
-- 연결한 후 다음 커맨드 실행
+- 연결한 후 다음 명령어 실행
 
 ```
-apt-get update
-apt-get upgrade
-apt-get install python3-pip
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install python3-pip
 ```
 
 ## 03. Jupyter 설치
@@ -41,15 +41,15 @@ exit()
 - 아래 명령어로 config 파일 생성
 
 ```
-jupyter notebook --generate-config
-vi ~/.jupyter/jupyter_notebook_config.py
+jupyter lab --generate-config
+vi ~/.jupyter/jupyter_lab_config.py
 ```
 
 - config 파일 하단에 아래 내용 추가
 
 ```
 c = get_config()
-c.JupyterApp.config_file_name = 'juyter_notebook_config.py'
+c.JupyterApp.config_file_name = 'juyter_lab_config.py'
 c.NotebookApp.allow_origin = '*'
 c.NotebookApp.ip = 'Compute Engine VM 인스턴스의 내부 IP'
 c.NotebookApp.open_browser = False
@@ -57,13 +57,26 @@ c.NotebookApp.password = '위에서 복사한 암호 붙여넣기'
 ```
 
 ## 05. Jupyter 실행
+- 아래 명령어로 실행. 만약 아래 명령어로 실행해도 안되면 브라우저 SSH를 닫고 다시 키기
 
 ```
-jupyter lab
+jupyter lab --ip=0.0.0.0 --port 8888 --no-browser
 ```
 
 - 만약 nohup으로 계속 띄우고 싶다면
 
 ```
 nohup jupyter lab --ip=0.0.0.0 --port 8888 --no-browser --allow-root 1>/dev/null 2>&1 &
+```
+
+- 만약 프로세스가 실행되어 있다고 하면
+
+```
+netstat -tnlp
+```
+
+- 위 결과에서 0.0.0.0:8888인 부분의 PID를 확인(PID/Program name)
+
+```
+kill -9 <PID>
 ```
