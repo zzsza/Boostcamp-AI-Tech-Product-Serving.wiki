@@ -14,7 +14,7 @@
 
 ## 02. 인스턴스 접속
 - VM 인스턴스 우측의 SSH 클릭 - 브라우저에서 SSH를 통해 연결
-- 연결한 후 다음 명령어 실행
+- 연결한 후 다음 명령어 실행(pip3가 동작하면 생략 가능)
 
 ```
 sudo apt-get update
@@ -44,6 +44,7 @@ jupyter lab --generate-config
 vi ~/.jupyter/jupyter_lab_config.py
 ```
 
+- 나올 때는 ESQ :wq
 - config 파일 하단에 아래 내용 추가
 
 ```
