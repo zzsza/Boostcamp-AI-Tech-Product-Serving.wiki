@@ -6,8 +6,8 @@
 - 방화벽 : HTTP 트래픽 허용, HTTPS 트래픽 허용
 - VPC 네트워크 - 방화벽 이동
   - 방화벽 규칙 만들기
-  - 이름 : jupyter
-  - 대상 태그 : jupyter
+  - 이름 : jupyterlab
+  - 대상 태그 : jupyterlab
   - 소스 필터(IPv4 범위) : 0.0.0.0/0
   - 지정된 프로토콜 및 포트 : TCP, 8888
 - Compute Engine으로 돌아가서 이름을 클릭한 후, 네트워킹에 jupyter 입력 후 저장
