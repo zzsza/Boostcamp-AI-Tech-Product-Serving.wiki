@@ -13,7 +13,7 @@
   </ul>
 <h1> Software 개발 </h1>
   <ul>
-    <li><a href="https://github.com/zzsza/Boostcamp-AI-Tech-Product-Serving/wiki/%2304.-Github%EB%A5%BC-%ED%86%B5%ED%95%B4-%ED%98%91%EC%97%85%ED%95%98%EA%B8%B0">Github를 통해 협업하기</a></li>
+    <li><a href="https://github.com/zzsza/Boostcamp-AI-Tech-Product-Serving/wiki/%2304.-Github%EB%A5%BC-%ED%86%B5%ED%95%B4-%ED%98%91%EC%97%85%ED%95%98%EA%B8%B0">GitHub를 통해 협업하기</a></li>
     <li><a href="https://github.com/zzsza/Boostcamp-AI-Tech-Product-Serving/wiki/%2305.-%EB%B2%84%EC%A0%80%EB%8B%9D-(Versioning)">버저닝</a></li>
     <li><a href="https://github.com/zzsza/Boostcamp-AI-Tech-Product-Serving/wiki/%2306.-%EB%A1%9C%EA%B9%85,-%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%A7%81-(Logging-&-Error-Handling)">로그, 에러 핸들링</a></li>
     <li><a href="https://github.com/zzsza/Boostcamp-AI-Tech-Product-Serving/wiki/%2307.-%ED%85%8C%EC%8A%A4%ED%8C%85-(Testing-in-Software)">테스팅</a></li>
